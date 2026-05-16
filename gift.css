@@ -1,0 +1,269 @@
+/* ==========================================
+   RESPONSIVE DESIGN - MOBILE / TABLET / PC
+   ========================================== */
+
+/* Планшеты */
+@media (max-width: 1024px) {
+  nav {
+    padding: 16px 24px;
+  }
+
+  .hero {
+    padding: 140px 20px 70px;
+  }
+
+  .stats {
+    max-width: 100%;
+    margin-bottom: 70px;
+  }
+
+  .section {
+    margin-bottom: 80px;
+  }
+
+  .cta-bottom {
+    padding: 70px 20px 90px;
+  }
+}
+
+/* Телефоны и маленькие планшеты */
+@media (max-width: 768px) {
+  /* NAV */
+  nav {
+    padding: 14px 18px;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .nav-logo {
+    font-size: 18px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+    padding: 8px 18px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 150px 20px 60px;
+  }
+
+  .badge {
+    font-size: 10px;
+    letter-spacing: 1px;
+    padding: 8px 16px;
+    margin-bottom: 24px;
+  }
+
+  .hero-title {
+    font-size: clamp(42px, 16vw, 80px);
+    line-height: 1;
+    letter-spacing: -1px;
+  }
+
+  .hero-sub {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 20px;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+    margin-top: 36px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    justify-content: center;
+    padding: 16px 24px;
+    font-size: 15px;
+  }
+
+  /* MASCOT */
+  .mascot-svg {
+    width: 92vw;
+    max-width: 320px;
+  }
+
+  /* STATS */
+  .stats {
+    grid-template-columns: 1fr;
+    border-radius: 18px;
+  }
+
+  .stat {
+    border-right: none;
+    border-bottom: 1px solid var(--border2);
+    padding: 24px 16px;
+  }
+
+  .stat:last-child {
+    border-bottom: none;
+  }
+
+  .stat-num {
+    font-size: 30px;
+  }
+
+  /* SECTIONS */
+  .section {
+    padding: 0 20px;
+    margin-bottom: 70px;
+  }
+
+  .section-title {
+    font-size: clamp(28px, 10vw, 44px);
+    margin-bottom: 32px;
+  }
+
+  /* GIFTS */
+  .gift-card {
+    flex: 0 0 160px;
+    padding: 20px 14px 16px;
+  }
+
+  .gift-emoji {
+    font-size: 38px;
+  }
+
+  .gift-name {
+    font-size: 14px;
+  }
+
+  .gift-price {
+    font-size: 13px;
+  }
+
+  /* FEATURES */
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .feature-card {
+    padding: 26px 22px;
+  }
+
+  .feature-title {
+    font-size: 17px;
+  }
+
+  .feature-desc {
+    font-size: 13px;
+  }
+
+  /* STEPS */
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .step {
+    border-right: none;
+    border-bottom: 1px solid var(--border2);
+    padding: 28px 22px;
+  }
+
+  .step:last-child {
+    border-bottom: none;
+  }
+
+  .step-num {
+    font-size: 38px;
+  }
+
+  /* CTA */
+  .cta-bottom {
+    padding: 60px 20px 80px;
+  }
+
+  .cta-title {
+    font-size: clamp(34px, 14vw, 72px);
+  }
+
+  .cta-sub {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 32px;
+  }
+
+  .cta-bottom .btn-primary {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+    font-size: 16px !important;
+    padding: 18px 24px !important;
+  }
+
+  /* FOOTER */
+  footer {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 12px;
+    padding: 24px 20px;
+  }
+
+  footer span:nth-child(2),
+  footer span:nth-child(4) {
+    display: none;
+  }
+
+  /* Частицы отключаем на мобильных */
+  .particle {
+    display: none;
+  }
+}
+
+/* Очень маленькие телефоны */
+@media (max-width: 480px) {
+  .hero {
+    padding-top: 160px;
+  }
+
+  .hero-title {
+    font-size: clamp(36px, 18vw, 64px);
+  }
+
+  .hero-sub {
+    font-size: 13px;
+  }
+
+  .gift-card {
+    flex: 0 0 145px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    font-size: 14px;
+    padding: 15px 20px;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .stat-num {
+    font-size: 26px;
+  }
+}
+
+/* Большие экраны */
+@media (min-width: 1600px) {
+  .hero {
+    padding-top: 190px;
+  }
+
+  .section,
+  .stats {
+    max-width: 1300px;
+  }
+
+  .hero-sub {
+    max-width: 650px;
+    font-size: 20px;
+  }
+}
